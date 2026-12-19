@@ -1,0 +1,38 @@
+name: Build IPA
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: macos-15-intel
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Arrange files (everything is in the repo root)
+        run: |
+          mkdir -p Sources Mods Docs
+          find . -maxdepth 1 -name '*.swift' -exec mv -n {} Sources/ \;
+          find . -maxdepth 1 -name '*.ocmod' -exec mv -n {} Mods/ \;
+          find . -maxdepth 1 -name 'MODDING.md' -exec mv -n {} Docs/ \;
+          ls -R . | grep -v '^./.git' | head -60
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate project
+        run: xcodegen generate
+
+      - name: Build
+        run: |
+          xcodebuild -project OpenCity.xcodeproj -scheme OpenCity -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
+
+      - name: Package IPA
+        run: |
+          mkdir Payload
+          cp -R build/Build/Products/Release-iphoneos/OpenCity.app Payload/
+          zip -qr OpenCity.ipa Payload
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: OpenCity-ipa
+          path: OpenCity.ipa
