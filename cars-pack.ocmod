@@ -1,0 +1,10 @@
+{
+  "format": "opencity-mod", "version": 1,
+  "id": "cars-pack", "name": "Пак машин", "author": "OpenCity",
+  "description": "Такси, автобус и оранжевый хот-род в дополнение к стандартным машинам.",
+  "vehicles": [
+    {"id": "taxi", "name": "Такси", "style": "sedan", "color": "#FFC107", "maxSpeed": 28, "accel": 12, "turn": 1.9},
+    {"id": "bus", "name": "Автобус", "style": "van", "color": "#1976D2", "maxSpeed": 20, "accel": 7, "turn": 1.2},
+    {"id": "hotrod", "name": "Хот-род", "style": "sport", "color": "#FF6F00", "maxSpeed": 48, "accel": 20, "turn": 2.2}
+  ]
+}

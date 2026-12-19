@@ -1,0 +1,8 @@
+{
+  "format": "opencity-mod", "version": 1,
+  "id": "player-hero", "name": "Городской герой", "author": "OpenCity",
+  "description": "Высокий герой в синем костюме и очках. Бегает быстро и прыгает очень высоко.",
+  "player": {"name": "Герой", "height": 1.95, "skin": "#F1C27D", "hair": "#0F0F0F", "hairStyle": "short",
+             "shirt": "#1565C0", "pants": "#0D47A1", "shoes": "#212121", "accessory": "glasses",
+             "walkSpeed": 5, "runSpeed": 11, "jumpPower": 11}
+}

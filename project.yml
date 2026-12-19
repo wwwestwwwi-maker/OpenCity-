@@ -1,0 +1,32 @@
+name: OpenCity
+options:
+  bundleIdPrefix: com.opencity
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  OpenCity:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+      - path: Mods
+        type: folder
+      - path: Docs
+        type: folder
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: OpenCity
+        UILaunchScreen: {}
+        UIRequiresFullScreen: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.opencity.game
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGNING_ALLOWED: "NO"

@@ -1,0 +1,11 @@
+{
+  "format": "opencity-mod", "version": 1,
+  "id": "map-neon-night", "name": "Неоновая ночь", "author": "OpenCity",
+  "description": "Тот же город, но глубокой ночью: светящиеся окна, фиолетовое небо, высокие небоскрёбы.",
+  "map": {
+    "name": "Неоновая ночь", "timeOfDay": 23,
+    "skyTop": "#050515", "skyBottom": "#2A1055",
+    "roadColor": "#1A1A24", "sidewalkColor": "#3A3A55",
+    "seed": 777, "density": 0.95, "maxHeight": 80
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format": "opencity-mod", "version": 1,
+  "id": "player-skater", "name": "Скейтер", "author": "OpenCity",
+  "description": "Парень в красной футболке, кепке и с рюкзаком. Быстрее и прыгает выше.",
+  "player": {"name": "Скейтер", "height": 1.78, "skin": "#C68642", "hair": "#B71C1C", "hairStyle": "cap",
+             "shirt": "#E53935", "pants": "#37474F", "shoes": "#FAFAFA", "accessory": "backpack",
+             "walkSpeed": 4.5, "runSpeed": 9, "jumpPower": 8.5}
+}

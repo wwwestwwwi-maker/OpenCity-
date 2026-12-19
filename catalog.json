@@ -1,0 +1,11 @@
+{
+  "mods": [
+    {"id": "weapons-fun", "name": "Весёлый арсенал", "author": "OpenCity", "description": "Краскомёт, снежки, хлопушка, усыпляющий луч", "url": "Mods/weapons-fun.ocmod", "version": 1},
+    {"id": "player-skater", "name": "Скейтер", "author": "OpenCity", "description": "Новый персонаж: кепка, рюкзак, быстрый бег", "url": "Mods/player-skater.ocmod", "version": 1},
+    {"id": "player-hero", "name": "Городской герой", "author": "OpenCity", "description": "Высокий герой в синем костюме", "url": "Mods/player-hero.ocmod", "version": 1},
+    {"id": "map-tropic", "name": "Тропический посёлок", "author": "OpenCity", "description": "Карта: бунгало, пальмы, фонтан", "url": "Mods/map-tropic.ocmod", "version": 1},
+    {"id": "map-neon-night", "name": "Неоновая ночь", "author": "OpenCity", "description": "Ночной город со светящимися окнами", "url": "Mods/map-neon-night.ocmod", "version": 1},
+    {"id": "cars-pack", "name": "Пак машин", "author": "OpenCity", "description": "Такси, автобус, хот-род", "url": "Mods/cars-pack.ocmod", "version": 1},
+    {"id": "crowd-colorful", "name": "Оживлённый город", "author": "OpenCity", "description": "Больше прохожих", "url": "Mods/crowd-colorful.ocmod", "version": 1}
+  ]
+}

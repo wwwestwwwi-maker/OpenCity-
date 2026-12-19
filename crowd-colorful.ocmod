@@ -1,0 +1,6 @@
+{
+  "format": "opencity-mod", "version": 1,
+  "id": "crowd-colorful", "name": "Оживлённый город", "author": "OpenCity",
+  "description": "Больше прохожих в ярких пастельных одеждах.",
+  "npcs": {"count": 55, "speed": 1.8, "shirtColors": ["#FF8A80", "#82B1FF", "#B9F6CA", "#FFE57F", "#EA80FC", "#84FFFF"]}
+}

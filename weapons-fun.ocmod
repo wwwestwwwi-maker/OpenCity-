@@ -1,0 +1,11 @@
+{
+  "format": "opencity-mod", "version": 1,
+  "id": "weapons-fun", "name": "Весёлый арсенал", "author": "OpenCity",
+  "description": "Краскомёт, снежки, хлопушка и усыпляющий луч. Никакого вреда: все просто падают и встают.",
+  "weapons": [
+    {"id": "paintball", "name": "Краскомёт", "kind": "paint", "color": "#FF3D81", "range": 40, "cooldown": 0.18, "speed": 38, "size": 0.16, "stunSeconds": 1.5},
+    {"id": "snowball", "name": "Снежки", "kind": "snowball", "range": 26, "cooldown": 0.45, "speed": 22, "size": 0.2, "stunSeconds": 1.2},
+    {"id": "confetti", "name": "Хлопушка", "kind": "confetti", "range": 14, "cooldown": 0.8, "speed": 18, "size": 0.08, "pellets": 14, "spread": 0.25, "stunSeconds": 1.0},
+    {"id": "stunray", "name": "Усыпляющий луч", "kind": "stun", "color": "#40E0FF", "range": 50, "cooldown": 0.6, "speed": 60, "size": 0.14, "stunSeconds": 4.0}
+  ]
+}
